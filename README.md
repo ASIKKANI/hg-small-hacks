@@ -1,14 +1,4 @@
----
-title: Radio Liminal 3D
-emoji: 📻
-colorFrom: yellow
-colorTo: gray
-sdk: gradio
-sdk_version: 4.44.0
-python_version: 3.12
-app_file: app.py
-pinned: false
----
+
 
 <div align="center">
   <img src="./logo.png" alt="Radio Liminal 3D Logo" width="300" style="border-radius: 12px; margin-bottom: 20px; box-shadow: 0 4px 20px rgba(0,0,0,0.5);" />
