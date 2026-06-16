@@ -72,3 +72,11 @@ Bridge python machine learning backends with beautiful interactive frontends.
 | **AI Application Engineer** | Building products, APIs, RAG systems, and user interfaces on top of LLMs. | $130K - $180K |
 | **Machine Learning Engineer (MLE)** | Curating training datasets, running fine-tuning (QLoRA) pipelines, and optimizing weights. | $150K - $220K |
 | **AI Solutions Architect** | Designing large-scale AI integrations, database pipelines, and proof-of-concept demos. | $140K - $190K |
+
+---
+
+## 🐙 Useful GitHub & Developer Profile Resources
+
+* 🛠️ **[Official GitHub Achievements documentation](https://docs.github.com/en/github/setting-up-and-managing-your-github-profile/customizing-your-profile/personalizing-your-profile#about-achievements)**
+* 🏆 **[GitHub Achievements Repository](https://github.com/drknzz/GitHub-Achievements)** (A comprehensive guide to all badges)
+
