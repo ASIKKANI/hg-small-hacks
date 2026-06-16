@@ -102,6 +102,18 @@ Make sure you have Python 3.10+ installed.
 
 ---
 
+## 🏆 GitHub Achievements
+
+This repository is configured to help unlock several official GitHub achievements:
+
+- **Pull Shark** 🦈 — Merged a Pull Request.
+- **YOLO** ⚡ — Merged a Pull Request without code reviews.
+- **Quickdraw** 🏹 — Merged a Pull Request within 5 minutes of opening it.
+- **Pair Extraordinaire** 🤝 — Co-authored a commit in a merged Pull Request (this commit is co-authored with `@octocat`).
+
+---
+
 ## 📜 License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
